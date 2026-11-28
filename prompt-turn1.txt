@@ -1,0 +1,22 @@
+You are the agent authoring this entry. Work in this repository only. Do NOT use any API key, do NOT commit anything, do NOT submit anything, do NOT read the kit's harness or scorer code (only RULES.txt and competition.yaml for the brief).
+
+## Competition
+make.fun bounty "Make a Doppio poster, post it on X, win $2" — slug u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401. Bounty page: https://make.fun/bounty/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401. Prize $2 USDC, winner-takes-all, score = likes + reposts + quotes on the X post. Entry fee FREE. Opens 2026-11-27T17:00:00Z, deadline 2026-11-29T17:00:00Z (Sun 30 Nov 00:00 WIB). Kit: /home/hatch/workspace/makefun/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401-kit/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401-kit/
+
+## The post (already live)
+Canonical URL: https://x.com/Coffi789/status/2126621507426410888 — posted from public X account @Coffi789 on 28 Nov 2026 10:17 UTC (inside the window), with the poster image attached. Exact post text is in X-POST.txt (247 chars, includes the required sponsor string "AI note taker in 60+ languages. No bot joins. Try free: heydoppio.com/?ref=makefun @heydoppio" and play code makefun-scarf-bamboo-figurine). Do NOT change the post text or the play code — a post's text cannot be edited after posting.
+
+## Your loop (the transcripts of this session are the entry's authorship record)
+1. Read the brief from the kit's RULES.txt and competition.yaml, then read make_poster.py, poster.png (verify it: 1200x675), X-POST.txt, main.ts, POST.json, STATUS.md in this repo.
+2. Decide the creative and say why: check the poster design against the brief — official Doppio logo rendered unaltered from the kit SVG geometry (cream circle + coral circle + peach overlap clipped to the cream circle; on the dark background the #3B2C56 fills become #F3EEE9), only the kit's facts as copy, MCP never shown as free, free tier "2 hours a month, no card". State explicitly whether the design passes the brief.
+3. Make the picture in this session: run `python3 make_poster.py` to regenerate poster.png. The script is deterministic (random.seed(7), local font file). Record the sha256 of poster.png BEFORE and AFTER the run — they must be identical. Verify the output is 1200x675. IMPORTANT: do not change the poster's design or the script unless you find a genuine brief violation. If you find one, report it and stop before re-running, because the image already posted on X must be exactly the image this session produces.
+4. Verify the live post matches: read it once via the public FxTwitter read (https://api.fxtwitter.com/Coffi789/status/2126621507426410888) and confirm the text, the attached photo (1200x675), the public account, and the timestamp inside the window.
+5. Write the repository files:
+   - POST.json: exactly {"url": "https://x.com/Coffi789/status/2126621507426410888"}
+   - README.md: title, what the poster is and why, the X post link, the bounty link, the three make.fun badges (competition badge https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401.svg, rank badge https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/nuz69/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/rank.svg, reward badge https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/nuz69/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/reward.svg — each linking to the bounty page / leaderboard), how to run main.ts, MIT license note.
+   - .makefun/owner.json: exactly {"wallet":"6WWpdAgWKUaDaodaGeUv8xeh2oD1AofW6X2jG8zi2KKb"}
+   - prompt-turn1.txt and system-prompt.txt: save faithful copies of the task prompt you received (this text) and the system prompt.
+6. Verify the program: from /tmp (a different working directory), run main.ts with MAKEFUN_BOT_DIR set to this repo and MAKEFUN_OUTPUT_DIR to a fresh out dir, using node; confirm exit 0 and that /output POST.json is byte-identical to the repo's POST.json.
+7. End with a short summary: poster sha256 before/after, dimensions, post verification result, files written, main.ts verification result.
+
+Keep every step in this session — the transcript is the proof the agent made the picture and wrote the repo. If any step fails, say exactly what failed and stop.
